@@ -1,1 +1,1 @@
-Welcome to the 7MGTR wiki!
+Rühmatöö "7MGTR" wiki.
