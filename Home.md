@@ -1,4 +1,6 @@
 Rühmatöö "7MGTR" wiki.
+Tiimiliikmed: Kristo Kontse, Kristo Raik, Ken Parijõgi.
+Meie eesmärk oli luua uuem ja moodsam veebileht Püha Johannese Koolile, kuna nende praegune leht on ajast maas ja disain on aegunud. Tegime interaktiivsema ja rohkem esinduslikuma veebilehe nende koolile. 
 
 | **Vastutusala või funktsionaalsus** | **Tähtaeg või kuupäev** | **Ajakulu** | **Vastutav rühmaliige** |
 | -------- | ------- | ------- | ------- |
